@@ -1,0 +1,8 @@
+﻿  Lampada.cpp
+  main.cpp
+  Robo.cpp
+  Gerando Código...
+x64\Debug\Lampada.obj : warning LNK4042: objeto especificado mais de uma vez; extras ignorados
+x64\Debug\PersonagemDeJogo.obj : warning LNK4042: objeto especificado mais de uma vez; extras ignorados
+x64\Debug\PetVirtual.obj : warning LNK4042: objeto especificado mais de uma vez; extras ignorados
+  aula10.vcxproj -> C:\Users\lorenna.silva\source\repos\aula10\x64\Debug\aula10.exe
